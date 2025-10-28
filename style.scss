@@ -1,0 +1,331 @@
+@font-face {
+    font-family:gt-regular ;
+    src: url(./gt-america-regular.woff2);
+}
+@font-face {
+    font-family:gt-expanded ;
+    src: url(./GT-America-Expanded-Bold.woff2);
+}
+@font-face {
+    font-family:gt-bold ;
+    src: url(./gt-america-bold.woff2);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: #FFFFFF;
+}
+@mixin flex-column($gap:0rem){
+    display: flex;
+    flex-direction: column;
+    gap: $gap;
+}
+
+main{
+    @include flex-column(0rem);
+    width: 100%;
+
+    section.view1{
+      background-color: #DDD8CE;
+      margin-top: 7rem;
+      @include flex-column(0rem);
+      width: 100%;
+      .hero{
+       @include flex-column(1.5rem);
+       width: 100%;
+       padding: 4rem 0rem;
+       margin-bottom: -0.2rem;
+       .media{
+        padding: 0rem 1rem;
+         @include flex-column(0rem);
+        img{
+            width: 100%;
+            height: 28rem;
+            border-radius: 2rem;
+
+        }
+        img:hover{
+           transform: scale(1.04);
+           transition: all 0.3s ease-in-out;
+           box-shadow: 0 0 20px rgb(255, 255, 255);
+           cursor: pointer;
+
+        }
+       }
+       .text{
+         @include flex-column(0.7rem);
+        text-align: center;
+        padding: 0.2rem 0.7rem;
+
+        h1{
+          font-family: Arial, Helvetica, sans-serif;
+          font-weight: 500;
+        }
+        p{
+            font-family:gt-regular;
+            font-size: 0.92rem;
+        }
+        .btn{
+         @include flex-column(0.5rem);
+         padding-top: 1rem;
+        button{
+            @include flex-column(1rem);
+            font-family:  gt-bold;
+            font-size: 1.1rem;
+            font-weight: 9000;
+            padding: 0.8rem 1.5rem;
+            width: 72%;
+            margin-left: 3.4rem;
+            align-items: center;
+            color: rgb(255, 255, 255);
+            background-color: black;
+        }
+        }
+       }
+      }
+    }
+    section.view2{
+      padding: 3rem 0rem;
+      @include flex-column(0rem);
+      width: 100%;
+
+      .shop{
+        @include flex-column(1rem);
+        width: 100%;
+        padding:0rem 0.7rem;
+
+        h1{
+        font-family: gt-regular;
+        font-size: 2rem;
+        font-weight: 300;
+        margin-left: 0.5rem;
+        }
+        .category{
+          display: flex;
+          flex-wrap: nowrap;
+          overflow: auto;
+          gap:0.6rem ;
+          img{
+            width: 100%;
+            height: 26rem;
+          }
+        }
+      }
+    }
+    section.view3{
+      @include flex-column(0rem);
+      width: 100%;
+      .hero{
+       @include flex-column(1.5rem);
+       width: 100%;
+       padding: 4rem 0rem;
+       margin-bottom: -0.2rem;
+       .media{
+        padding: 0rem 0.7rem;
+         @include flex-column(0rem);
+        img{
+            width: 100%;
+            height: 28rem;
+                 
+
+        }
+       }
+       .text{
+         @include flex-column(0.7rem);
+        text-align: center;
+        padding: 0.2rem 0.7rem;
+
+        h1{
+          font-family: Arial, Helvetica, sans-serif;
+          font-weight: 500;
+        }
+        p{
+            font-family:gt-regular;
+            font-size: 0.92rem;
+        }
+        .btn{
+         @include flex-column(0.5rem);
+         padding-top: 1rem;
+        button{
+            @include flex-column(1rem);
+            font-family:  gt-bold;
+            font-size: 1.1rem;
+            font-weight: 9000;
+            padding: 0.8rem 1.5rem;
+            width: 72%;
+            margin-left: 3.4rem;
+            align-items: center;
+            color: rgb(255, 255, 255);
+            background-color: black;
+        }
+        }
+       }
+      }
+    }
+     section.view4{
+      padding: 3rem 0rem;
+      @include flex-column(0rem);
+      width: 100%;
+
+      .shop{
+        @include flex-column(4rem);
+        width: 100%;
+        padding:0rem 0.7rem;
+        margin-top: -4rem;
+
+        h1{
+        font-family: gt-regular;
+        font-size: 1.8rem;
+        font-weight: 300;
+        margin-left: 0.5rem;
+        text-align: center;
+        }
+        .category{
+          display: flex;
+          flex-wrap: wrap;
+          gap:1.8rem;
+          justify-content: center;
+          img{
+            width: 26%;
+            height: 5.8rem;
+          }
+        }
+      }
+    }
+}
+
+@media (min-width:900px){
+    main{
+     section.view1{
+            background-color: #DDD8CE;
+            padding: 5rem 0rem;
+            margin-bottom: -0.7rem;
+            .hero{
+              flex-direction: row-reverse;
+              display: flex;
+              gap: 0rem;
+              margin-bottom: -4rem;
+
+              .media{ 
+              padding-right: 10rem;
+              margin-top: -5rem;
+              
+                img{
+                  height: 42rem;
+                  width: 35rem;
+                  border-radius: 5rem;
+                }
+                
+              }
+             
+            .text{
+              align-items: start;
+              padding: 6rem 0rem;
+              margin-left: 3.5rem;
+
+              h1{
+                font-size: 3rem;
+                font-weight: 500;
+              }
+              p{
+                padding-top: 1.5rem;
+                width: 90%;
+                font-size: 1.1rem;
+                text-align: start;
+              }
+              .btn{
+                display: flex;
+                flex-direction: row;
+              button{
+                width: fit-content;
+                display: flex;
+                margin-left: -0.1rem;
+              }
+            }
+
+             }
+        }
+    }
+     section.view2{
+       .shop{
+        padding: 0rem 2.5rem;
+       }
+    }
+
+    section.view3{
+      flex-direction: row;
+
+      .hero{
+        flex-direction: row;
+
+        .media{
+        width: 120%;
+        img{
+          height:40rem ;
+          margin-left: -5rem;
+        }
+        }
+       .text{
+        background-color: black;
+        text-align: start;
+        padding: 12rem 1.2rem;
+        margin-left: -8rem;
+        display: flex;
+        gap: 1rem;
+        height:40rem ;
+        
+
+        h1{
+          color: white;
+          font-size: 2.5rem;
+          font-weight: 700;
+        }
+
+        p{
+          font-size: 1.1rem;
+          color: white;
+        }
+
+        .btn{
+          display: flex;
+          flex-direction: row;
+
+          button{
+            background-color: white;
+             width: 32%;
+            margin-left: 0.2rem;
+            color: black;
+          }
+          
+        }
+       }
+
+      }
+    }
+
+    section.view4{
+       flex-direction: row;
+      .shop{
+        h1{
+          font-size: 2rem;
+        }
+      .category{
+        padding-top: 2rem;
+        display: flex;
+        flex-direction: row;
+        gap: 2rem;
+
+        img{
+          width: 9rem;
+          height: 9rem;
+        }
+      }
+    }
+    }
+}
+}
